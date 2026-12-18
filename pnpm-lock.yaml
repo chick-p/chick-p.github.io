@@ -79,8 +79,8 @@ importers:
         specifier: ^8.74.0
         version: 8.74.0(eslint@10.16.0)(typescript@6.0.3)
       zenn-content-css:
-        specifier: ^0.5.18
-        version: 0.5.18
+        specifier: ^0.5.20
+        version: 0.5.20
 
 packages:
 
@@ -2448,8 +2448,8 @@ packages:
     resolution: {integrity: sha512-rVksvsnNCdJ/ohGc6xgPwyN8eheCxsiLM8mxuE/t/mOVqJewPuO1miLpTHQiRgTKCLexL4MeAFVagts7HmNZ2Q==}
     engines: {node: '>=10'}
 
-  zenn-content-css@0.5.18:
-    resolution: {integrity: sha512-2Q9xdCXQbCs7/vWtDpQDwqHJf84AzzMa/CGS/BePvyfF7If8CWDtJSnUYkSqOAep63EHh0/Uoo1soaal8fjrgQ==}
+  zenn-content-css@0.5.20:
+    resolution: {integrity: sha512-DYee8r/AA2NfcZvOSnGiZ7pXpTER7X74ml2WvKUs5M4jwFFwrjQC0/COw9o+bk4+JfmyVYAmIYiJQEWnGWKziw==}
 
   zod-validation-error@4.0.2:
     resolution: {integrity: sha512-Q6/nZLe6jxuU80qb/4uJ4t5v2VEZ44lzQjPDhYJNztRQ4wyWc6VF3D3Kb/fAuPetZQnhS3hnajCf9CsWesghLQ==}
@@ -5390,7 +5390,7 @@ snapshots:
 
   yocto-queue@0.1.0: {}
 
-  zenn-content-css@0.5.18: {}
+  zenn-content-css@0.5.20: {}
 
   zod-validation-error@4.0.2(zod@4.6.7):
     dependencies:
