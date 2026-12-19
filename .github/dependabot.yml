@@ -24,7 +24,6 @@ updates:
         patterns:
           - "next"
           - "@next/*"
-          - "eslint-config-next"
       react:
         patterns:
           - "react"
@@ -32,10 +31,7 @@ updates:
       mdxjs:
         patterns:
           - "@mdx-js/*"
-      eslint:
+      lint:
         patterns:
-          - "@eslint/*"
-          - "eslint"
-          - "eslint-config-*"
+          - "oxlint"
           - "prettier"
-          - "typescript-eslint"
